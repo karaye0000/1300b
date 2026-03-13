@@ -1,0 +1,18 @@
+{
+  "imagePath": "image-targets/1300b_target.png",
+  "name": "1300b",
+  "type": "PLANAR",
+  "properties": {
+    "top": 0,
+    "left": 53,
+    "width": 663,
+    "height": 884,
+    "isRotated": true,
+    "originalWidth": 768,
+    "originalHeight": 884
+  },
+  "userMetadataIsJson": true,
+  "loadAutomatically": true,
+  "created": 1760347973776,
+  "updated": 1760348262342
+}
